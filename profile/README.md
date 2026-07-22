@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/banner.png">
+  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/logo.png">
 </p>
 
 <h1 align="center">Harlow Solutions</h1>
