@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/banner.png
+  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/banner.png" alt="Harlow Solutions Banner" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/profile</p>
+  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/banner.png">
+</p>
 
 <h1 align="center">Harlow Solutions</h1>
 
@@ -16,17 +17,17 @@ Trusted technology, software, healthcare communications, print, and fulfilment s
 </p>
 
 <p align="center">
-  <a href="https://www.harlowsolutions.co.uk">Website</a> •
-  https://www.linkedin.com/company/harlowsolutions/">LinkedIn</a>
+  <a href="https://www.harlowsolutions.co.uk">🌐 Website</a> •
+  <a href="https://www.linkedin.com/company/harlowsolutions/">💼 LinkedIn</a>
 </p>
 
 ---
 
 ## 🚀 About Harlow Solutions
 
-Family-owned since founded in **1947**, we’ve been a trusted partner to key public and private sectors, including the NHS, Local Authorities, Emergency Services, and the Pharmaceutical industry. 
-We specialise in delivering digital and essential print communications, managed stock, mailing, and fulfilment services. By partnering with us, 
-these institutions can streamline their focus on core services, leading to increased efficiency in service delivery to their communities.
+Family-owned since founded in **1947**, we've been a trusted partner to key public and private sectors, including the NHS, Local Authorities, Emergency Services, and the Pharmaceutical industry.
+
+We specialise in delivering digital and essential print communications, managed stock, mailing, and fulfilment services. By partnering with us, these institutions can focus on their core services while improving efficiency and service delivery.
 
 ---
 
@@ -94,7 +95,7 @@ End-to-end operational support.
 
 ---
 
-## 📍 Locations
+## 📍 Location
 
 **Head Office**
 
@@ -107,11 +108,12 @@ United Kingdom
 ## 🌐 Connect
 
 <p align="center">
-  <a href="https://www.harlowsolutions.co.uk">
-    https://img.shields.io/badge/Website-harlowsolutions.co.uk-0066CC?style=for-the-badge
+  ://www.harlowsolutions.co.uk">
+    <img src="https://img.shields.io/badge/Website-harlowsolutions.co.uk-0066CC?style=for-the-badge" alt="Website">
   </a>
-  <a href="https://www.linkedin.com/company/harlowsolutions/">
-    https://img.shields.io/badge/LinkedIn-Harlow%20Solutions-0077B5?style=for-the-badge&logo=linkedin
+
+  .linkedin.com/company/harlowsolutions/">
+    <img src="https://img.shields.io/badge/LinkedIn-Harlow%20Solutions-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
 </p>
 
