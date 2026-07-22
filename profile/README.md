@@ -104,11 +104,10 @@ United Kingdom
 ## 🌐 Connect
 
 <p align="center">
-  ://www.harlowsolutions.co.uk">
+  <a href="http://www.harlowsolutions.co.uk">
     <img src="https://img.shields.io/badge/Website-harlowsolutions.co.uk-0066CC?style=for-the-badge" alt="Website">
   </a>
-
-  .linkedin.com/company/harlowsolutions/">
+  <a href="https://www.linkedin.com/company/harlowsolutions/">
     <img src="https://img.shields.io/badge/LinkedIn-Harlow%20Solutions-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
 </p>
