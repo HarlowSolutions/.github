@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/banner.png" alt="Harlow Solutions Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/banner.png" alt="Harlow Solutions Banner">
 </p>
 
 <p align="center">
