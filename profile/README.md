@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/banner.png" alt="Harlow Solutions Banner">
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/HarlowSolutions/.github/main/logo.png">
 </p>
 
